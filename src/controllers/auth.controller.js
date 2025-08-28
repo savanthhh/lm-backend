@@ -83,6 +83,7 @@ exports.logout = async (req, res) => {
         }
         } catch {}
     }
+    //hello
         res.clearCookie('accessToken', { path: '/' });
         res.clearCookie('refreshToken', { path: '/' });
         res.json({ message: 'Logged out' });
